@@ -56,15 +56,17 @@ def main():
 
         # 比较用户猜测与目标数字，给出提示
         if guess > target:
-            print("猜大了，再试一次！\n")
+            print("猜大了")
         elif guess < target:
-            print("猜小了，再试一次！\n")
+            print("猜小了")
         else:
             # 猜对了，显示结果并结束游戏
             print("-" * 40)
             print(f"恭喜你，猜对了！答案是 {target}。")
             print(f"你一共猜了 {guess_count} 次。")
             break
+        # 打印一段文本鼓励还没猜对答案的用户
+        print("没关系，再试一次吧！\n")
 
 
 # 当直接运行此脚本时，执行 main 函数
